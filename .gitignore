@@ -1,0 +1,10 @@
+# Private family files. Never commit these.
+/family.md
+/kids/
+/skills/schedule.md
+/tmp/
+
+# App and system files
+.DS_Store
+.obsidian/
+/examples/family/tmp/
