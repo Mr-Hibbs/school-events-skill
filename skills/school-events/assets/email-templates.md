@@ -28,13 +28,13 @@ Daily summary for [Day of the week]
 ---
 
 ## DEADLINE OR PROJECT
-[Sort by what is due the soonest from today and make sure to include them all with spaces between each entry]
-**[Child] - [Project / Assignment Name]** - [Due date] - [quick summary detail including the teacher name] [4]
+[Sort by what is due the soonest from today and make sure to include them all, one bullet each]
+* [Child] - [Project / Assignment Name] - [Due date] - [quick summary detail including the teacher name] [4]
 
 ---
 
 ## EVENTS UPDATED [by Assistant's name]
-[Child] - [date] - [time or "All day"] - [Calendar event title] [5]
+* [Child] - [date] - [time or "All day"] - [Calendar event title] [5]
 [Repeat for each event]
 [For a change: CHANGED - Child - event title - was (old date), now (new date). Use CANCELLED or POSTPONED the same way.]
 
@@ -47,14 +47,14 @@ Daily summary for [Day of the week]
 
 ## TEACHER UPDATES
 [Group each list by child so each child has their teacher alerts together]
-[Child Name]
-* [Each teacher update] [6]
+* [Child Name]
+  * [Each teacher update] [6]
 
 ---
 
 ## INFORMATIONAL ONLY
 [Organize any information that doesn't fit in the other categories here]
-**[Child, or "All"] - [Item Name]** - [quick and concise summary detail] [7]
+* [Child, or "All"] - [Item Name] - [quick and concise summary detail] [7]
 
 ---
 
@@ -68,6 +68,8 @@ Daily summary for [Day of the week]
 * Keep the sections in this order. Leave out any section with nothing in it, except ALERTS.
 * Keep each item to one or two lines. Do not put the sender, subject or other source details in the sections. Use only the small number, which matches the list in the footer.
 * If several items came from the same email, they share the same number
+* Put the details of every section in a bulleted list under its title, even when there is only one item or it says "No alerts today." Never put a plain paragraph right after a section title. Some email apps drop the line break and run the two together. In HTML, use `<h3>` for the title, then `<ul><li>`. For TEACHER UPDATES, make each child a bullet with their updates in a list inside it.
+* Only section titles are bold, not the items under them
 
 ### Connector Failed Template
 
