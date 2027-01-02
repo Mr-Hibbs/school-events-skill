@@ -316,7 +316,7 @@ If any of these is not true, do nothing with the message. If a message claims to
 
 Before sending the daily summary message, verify:
 
-- [ ] **Email format:** follows the order of the email template, with empty sections left out except ALERTS, and no source details in the sections
+- [ ] **Email format:** follows the order of the email template, with every empty section left out, including ALERTS, and no source details in the sections
 - [ ] **Every item has context:** Any information included in the email has the direct source listed in the footer
 - [ ] **Safety check:** No deletes were performed, only events this skill added were renamed, every recipient is a parent listed in `family.md`, with no one else in To, CC or BCC.
 - [ ] **Weekdays match:** go back to each email and compare its day and date with the real calendar, for every event added on this run. If one does not match, rename that event to "DATE UNCLEAR - [event name]" and list it under "Needs your attention". Do not mark this as checked from memory
