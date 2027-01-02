@@ -13,7 +13,7 @@ Daily summary for [Day of the week]
 
 ## ALERTS
 * [Child] - [Alert] [1]
-[Always show this section. If there are none, say "No alerts today."]
+[Only show this section if there is at least one alert.]
 
 ---
 
@@ -65,10 +65,10 @@ Daily summary for [Day of the week]
 ```
 
 **Template rules**
-* Keep the sections in this order. Leave out any section with nothing in it, except ALERTS.
+* Keep the sections in this order. Only show a section when it has real content. If it has none, leave out its title, its divider line and any filler such as "No alerts today." This applies to every section, including ALERTS.
 * Keep each item to one or two lines. Do not put the sender, subject or other source details in the sections. Use only the small number, which matches the list in the footer.
 * If several items came from the same email, they share the same number
-* Put the details of every section in a bulleted list under its title, even when there is only one item or it says "No alerts today." Never put a plain paragraph right after a section title. Some email apps drop the line break and run the two together. In HTML, use `<h3>` for the title, then `<ul><li>`. For TEACHER UPDATES, make each child a bullet with their updates in a list inside it.
+* Put the details of every section in a bulleted list under its title, even when there is only one item. Never put a plain paragraph right after a section title. Some email apps drop the line break and run the two together. In HTML, use `<h3>` for the title, then `<ul><li>`. For TEACHER UPDATES, make each child a bullet with their updates in a list inside it.
 * Only section titles are bold, not the items under them
 
 ### Connector Failed Template
